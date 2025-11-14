@@ -1,0 +1,1 @@
+export { default as LargeUserInfo } from "./LargeUserInfo.vue"

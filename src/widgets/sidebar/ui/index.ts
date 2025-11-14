@@ -1,0 +1,1 @@
+export { default as ProfileSidebar } from "./Sidebar.vue"
